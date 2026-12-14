@@ -1,0 +1,7 @@
+# build output
+bin/
+obj/
+
+# editor files
+.vs/
+*.user

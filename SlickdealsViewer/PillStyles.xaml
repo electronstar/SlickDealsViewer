@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!--
+    Buttons like the site's "Personalize Frontpage": a dark pill with a grey outline.
+    Merged into the containers that should use it, so cards and section headings are not affected.
+-->
+<ResourceDictionary
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <Style TargetType="Button" BasedOn="{StaticResource DefaultButtonStyle}">
+        <Setter Property="FontFamily" Value="ms-appx:///Assets/Fonts/InterVariable.ttf#Inter Variable" />
+        <Setter Property="FontSize" Value="13" />
+        <Setter Property="FontWeight" Value="SemiBold" />
+        <Setter Property="Height" Value="34" />
+        <Setter Property="Padding" Value="16,0" />
+        <Setter Property="CornerRadius" Value="17" />
+        <Setter Property="BorderThickness" Value="2" />
+    </Style>
+
+    <Style TargetType="ToggleButton" BasedOn="{StaticResource DefaultToggleButtonStyle}">
+        <Setter Property="FontFamily" Value="ms-appx:///Assets/Fonts/InterVariable.ttf#Inter Variable" />
+        <Setter Property="FontSize" Value="13" />
+        <Setter Property="FontWeight" Value="SemiBold" />
+        <Setter Property="Height" Value="34" />
+        <Setter Property="Padding" Value="16,0" />
+        <Setter Property="CornerRadius" Value="17" />
+        <Setter Property="BorderThickness" Value="2" />
+    </Style>
+
+    <SolidColorBrush x:Key="ButtonBackground" Color="#333333" />
+    <SolidColorBrush x:Key="ButtonBackgroundPointerOver" Color="#444444" />
+    <SolidColorBrush x:Key="ButtonBackgroundPressed" Color="#2A2A2A" />
+    <SolidColorBrush x:Key="ButtonForeground" Color="#E0E0E0" />
+    <SolidColorBrush x:Key="ButtonForegroundPointerOver" Color="#FFFFFF" />
+    <SolidColorBrush x:Key="ButtonForegroundPressed" Color="#CCCCCC" />
+    <SolidColorBrush x:Key="ButtonBorderBrush" Color="#999999" />
+    <SolidColorBrush x:Key="ButtonBorderBrushPointerOver" Color="#CCCCCC" />
+    <SolidColorBrush x:Key="ButtonBorderBrushPressed" Color="#999999" />
+
+    <SolidColorBrush x:Key="ToggleButtonBackground" Color="#333333" />
+    <SolidColorBrush x:Key="ToggleButtonBackgroundPointerOver" Color="#444444" />
+    <SolidColorBrush x:Key="ToggleButtonBackgroundPressed" Color="#2A2A2A" />
+    <SolidColorBrush x:Key="ToggleButtonBackgroundDisabled" Color="#222222" />
+    <SolidColorBrush x:Key="ToggleButtonForeground" Color="#E0E0E0" />
+    <SolidColorBrush x:Key="ToggleButtonForegroundPointerOver" Color="#FFFFFF" />
+    <SolidColorBrush x:Key="ToggleButtonForegroundPressed" Color="#CCCCCC" />
+    <SolidColorBrush x:Key="ToggleButtonForegroundDisabled" Color="#777777" />
+    <SolidColorBrush x:Key="ToggleButtonBorderBrush" Color="#999999" />
+    <SolidColorBrush x:Key="ToggleButtonBorderBrushPointerOver" Color="#CCCCCC" />
+    <SolidColorBrush x:Key="ToggleButtonBorderBrushPressed" Color="#999999" />
+    <SolidColorBrush x:Key="ToggleButtonBorderBrushDisabled" Color="#555555" />
+
+    <SolidColorBrush x:Key="ToggleButtonBackgroundChecked" Color="#333333" />
+    <SolidColorBrush x:Key="ToggleButtonBackgroundCheckedPointerOver" Color="#444444" />
+    <SolidColorBrush x:Key="ToggleButtonBackgroundCheckedPressed" Color="#2A2A2A" />
+    <SolidColorBrush x:Key="ToggleButtonBackgroundCheckedDisabled" Color="#333333" />
+    <SolidColorBrush x:Key="ToggleButtonForegroundChecked" Color="#FFFFFF" />
+    <SolidColorBrush x:Key="ToggleButtonForegroundCheckedPointerOver" Color="#FFFFFF" />
+    <SolidColorBrush x:Key="ToggleButtonForegroundCheckedPressed" Color="#CCCCCC" />
+    <SolidColorBrush x:Key="ToggleButtonForegroundCheckedDisabled" Color="#999999" />
+    <SolidColorBrush x:Key="ToggleButtonBorderBrushChecked" Color="#999999" />
+    <SolidColorBrush x:Key="ToggleButtonBorderBrushCheckedPointerOver" Color="#CCCCCC" />
+    <SolidColorBrush x:Key="ToggleButtonBorderBrushCheckedPressed" Color="#999999" />
+    <SolidColorBrush x:Key="ToggleButtonBorderBrushCheckedDisabled" Color="#666666" />
+
+    <SolidColorBrush x:Key="ComboBoxBackground" Color="#333333" />
+    <SolidColorBrush x:Key="ComboBoxBackgroundPointerOver" Color="#444444" />
+    <SolidColorBrush x:Key="ComboBoxBorderBrush" Color="#999999" />
+    <SolidColorBrush x:Key="ComboBoxBorderBrushPointerOver" Color="#CCCCCC" />
+
+    <SolidColorBrush x:Key="TextControlBackground" Color="#333333" />
+    <SolidColorBrush x:Key="TextControlBackgroundPointerOver" Color="#3D3D3D" />
+    <SolidColorBrush x:Key="TextControlBackgroundFocused" Color="#222222" />
+    <SolidColorBrush x:Key="TextControlBorderBrush" Color="#999999" />
+    <SolidColorBrush x:Key="TextControlBorderBrushPointerOver" Color="#CCCCCC" />
+    <SolidColorBrush x:Key="TextControlBorderBrushFocused" Color="#CCCCCC" />
+</ResourceDictionary>
