@@ -6,6 +6,28 @@ highlighting.
 
 This is a personal project. It is not affiliated with or endorsed by Slickdeals.
 
+![The app showing deals grouped by category](docs/main.png)
+
+## What it does
+
+Slickdeals shows deals as one long mixed feed. This app sorts them into categories so you can go straight
+to what you care about.
+
+- **Grouped by category.** Click a category button to jump to its section. The categories are keyword
+  lists that you can edit.
+- **Two lists.** Switch between the front page and Popular Deals.
+- **Quick to scan.** Search titles, sort each section, zoom, and show only what is new.
+
+### Search
+
+Type in the search box to narrow every category at once. Here, `lego`:
+
+![Searching for lego, with the search box outlined in red](docs/search.png)
+
+### Popular Deals
+
+![The Popular Deals list, grouped the same way](docs/popular.png)
+
 ## Using it
 
 On launch the app loads slickdeals.net, waits for the cards and shows them grouped. To refresh deals,
