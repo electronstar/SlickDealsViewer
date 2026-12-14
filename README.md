@@ -2,13 +2,13 @@
 
 A dark-themed WinUI 3 app for browsing Slickdeals. On launch it reads the deals from the site with a
 built-in browser (WebView2), then shows them grouped by category, with search, sorting and "new"
-highlighting. The browser closes once the deals are read.
+highlighting.
 
 This is a personal project. It is not affiliated with or endorsed by Slickdeals.
 
 ## Using it
 
-On launch the app loads slickdeals.net, waits for the cards and shows them grouped. To get newer deals,
+On launch the app loads slickdeals.net, waits for the cards and shows them grouped. To refresh deals,
 close and reopen it.
 
 Clicking a deal card opens it in your default browser.
@@ -30,11 +30,7 @@ Uses Windows App SDK 2.7.2, unpackaged.
 
 ## New only
 
-The **New only** button hides everything except deals marked NEW. It is off again at each launch.
-
-## Window
-
-Size, position and maximized state are saved in `view.json` when you close the app.
+The **New only** button shows deals that are new since last launch (i.e. refresh).
 
 ## Frontpage and Popular
 
@@ -45,15 +41,12 @@ app starts on Frontpage, and each list keeps its own record of what is new.
 
 ## Sorting
 
-The sort box orders the cards inside each section: newest, most votes, or title A-Z. New deals are not
-moved to the top; they carry a NEW badge, and **New only** shows just those. The choice is remembered in
-`view.json`.
+The sort box orders the cards inside each section: newest, most votes, or title A-Z.
 
 ## Zoom and sections
 
 In the deals view, Ctrl + mouse wheel, Ctrl + plus/minus/0 or the buttons at the bottom right zoom from
-50% to 200%; the cards re-wrap to fit. Click a section heading to collapse or expand it. Both are
-remembered in `view.json`, next to the exe.
+50% to 200%; the cards re-wrap to fit. Click a section heading to collapse or expand it.
 
 ## Font
 
@@ -70,16 +63,10 @@ Next to the exe, created from `filters.default.json` on first run.
 ```
 
 - A deal goes to the **first** category, in file order, with a keyword in its title. Matching ignores
-  case, uses whole words and allows a plural. Everything else goes to "Other", which cannot be turned off.
+  case, uses whole words and allows a plural. Everything else goes to "Other".
 - `enabled: false` hides the section. Right-clicking its button writes this value back; clicking the button
   jumps to the section, showing it first if it was hidden.
 - Edit, then click **Reload filters**. An invalid file is reported and the previous settings stay.
-
-## cache.json and "new"
-
-`{ "seen": { "<thread id>": "<last seen, UTC>" } }`, next to the exe. A deal is **new** if its id was not
-in this file when the app started. Nothing is marked on the first run. Entries not seen for 30 days
-are dropped.
 
 ## If it stops finding deals
 
